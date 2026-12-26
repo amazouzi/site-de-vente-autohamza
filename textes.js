@@ -18,7 +18,7 @@ window.TEXTES = {
 "renault-captur":{fr:"Petit format, grande allure.",ar:"هادي اللي تصلاح ليك ألمدام",pour:["ville","famille"],
  d:"Bleu profond, toit noir, regard à LED en forme de C : le Captur met de la couleur dans la ville. Haut perché mais court (4,23 m), il se gare facilement et accueille quand même toute la famille.",
  plus:["Peinture bicolore bleu et noir","4,23 m : facile à garer","Banquette arrière coulissante"],opt:["Écran EASY LINK","Caméra de recul","Climatisation automatique","Clé mains libres","Chargeur sans fil","Apple CarPlay et Android Auto"]},
-"mercedes-classe-c":{fr:"L'étoile, sans attendre.",ar:"هادي خاصها غير الكوستيم",pour:["prestige","route"],
+"mercedes-classe-c":{fr:"L'étoile, sans attendre.",ar:"هادي إلا شافوك دايز بيها، يسحاب ليهم شي وزير",pour:["prestige","route"],
  d:"Une vraie Mercedes à propulsion, compacte et solide de ligne. Sa robe noire, ses trois lames argentées et sa grande étoile dans la calandre lui donnent une élégance classique qui traverse les modes.",
  plus:["Élégance intemporelle","Coffre de 475 litres","Accès à l'univers Mercedes"],opt:["Système COMAND","Sièges à réglage électrique","Aide au stationnement","Régulateur de vitesse","Climatisation automatique","Phares directionnels"]},
 "nissan-qashqai":{fr:"Le SUV que tout le monde connaît. Pour de bonnes raisons.",ar:"هادي كيعرفها حتى نسيبك",pour:["famille","ville"],
