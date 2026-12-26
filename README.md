@@ -6,3 +6,8 @@ Ses changements sont écrits dans l'`index.html` **de l'artifact**, entre `/*DON
 
 - `gabarit.txt` est la copie exacte d'`index.html`, utilisée à chaque enregistrement. Après une modification d'`index.html` : `cp index.html gabarit.txt`.
 - Avant de renvoyer `index.html` vers l'artifact, reprendre les données en ligne entre les deux repères, sinon les changements du propriétaire sont perdus.
+
+## Mise en ligne sur GitHub
+
+Settings → Pages → Deploy from a branch → `main`, dossier `/ (root)` → Save. Adresse : https://amazouzi.github.io/site-de-vente-autohamza/
+Chaque envoi sur `main` met ensuite le site à jour tout seul. « Gérer mon site » n'apparaît pas à cette adresse : modifiez `vehicules.js` et `textes.js`.
