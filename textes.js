@@ -6,7 +6,7 @@ window.TEXTES = {
 "mercedes-classe-e":{fr:"Arrivez. Tout le monde a déjà compris.",ar:"هادي هي اللي تجي مع سيادتكم",pour:["prestige","route"],
  d:"Grande berline de direction, longue de 4,94 m, la Classe E est faite pour avaler l'autoroute dans le silence. Celle-ci ajoute une présence rare : calandre à lames verticales, regard à LED et bouclier sport, sur un gris graphite qui va à toutes les occasions.",
  plus:["Confort de grande routière","Coffre de 540 litres","Face avant au style sport"],opt:["Double écran MBUX","Caméra de recul","Sièges chauffants","Aide au stationnement","Éclairage d'ambiance","Régulateur adaptatif"]},
-"vw-tiguan":{fr:"La famille devant, les soucis derrière.",pour:["famille","route"],
+"vw-tiguan":{fr:"La famille devant, les soucis derrière.",ar:"ها أنت مولاي، ركّب وتبرّع أنت والوليدات",pour:["famille","route"],
  d:"Le Tiguan fait tout bien : position haute, grand coffre, habitacle lumineux sous son toit ouvrant. En bleu nuit, avec ses barres chromées et sa signature à LED, il reste élégant du lundi à l'école au dimanche à Ifrane.",
  plus:["Toit ouvrant panoramique","Jusqu'à 615 litres de coffre","Position de conduite haute"],opt:["Compteurs numériques","Régulateur adaptatif","Hayon électrique","Caméra de recul","Climatisation trois zones","Apple CarPlay et Android Auto"]},
 "ford-kuga":{fr:"Un SUV qui a du muscle et de belles manières.",pour:["famille","route"],
