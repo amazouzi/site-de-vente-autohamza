@@ -13,6 +13,7 @@
 <nav><a href="#stock">Voitures</a><a href="#achat">Acheter</a><a href="#contact">Contact</a></nav>
 <a class="btn call" data-tel><svg><use href="#tel"/></svg><span></span></a></header>
 
+<div class="adm bandeau"><b>Votre espace</b><button class="btn" data-gerer>Gérer mon site</button></div>
 <main id="home">
 <section id="accueil" class="hero"><div class="say"><h1>Votre prochaine automatique vous attend à Meknès</h1><p class="ar" lang="ary" dir="rtl">مرحبا بيك</p><div id="hname"></div><div class="row"><a class="btn" id="hsee">Découvrir cette voiture</a><a class="btn line" data-wa>Demander un prix</a></div></div>
 <a class="frame" id="hpic"><img alt="" width="1170" height="780" fetchpriority="high"></a>
@@ -56,6 +57,7 @@
 <div id="cta"><a class="btn line" data-tel><svg><use href="#tel"/></svg><span></span></a><a class="btn" data-wa>WhatsApp</a></div>
 <div id="cmpbar" hidden><span></span><button class="btn" id="cmpgo">Comparer</button><button class="btn line" id="cmpx">Vider</button></div>
 <dialog id="dlg" aria-label="Comparaison"></dialog>
-<script src="vehicules.js"></script><script src="textes.js"></script><script src="modeles.js"></script><script src="app.js"></script>
+<dialog id="gest" aria-label="Gérer mon site"></dialog>
+<script src="vehicules.js"></script><script src="textes.js"></script><script src="donnees.js"></script><script src="modeles.js"></script><script src="app.js"></script><script src="gestion.js"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body></html>
