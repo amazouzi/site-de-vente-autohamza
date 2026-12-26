@@ -3,7 +3,7 @@
    déplacez-la dans « vu » (vehicules.js) : elle sera alors affichée comme présente. pour : famille, ville, route, prestige.
    ar (facultatif) : darija dictée par Auto Hamza ou copiée d'une source marocaine. Ne rien inventer, ne rien traduire. */
 window.TEXTES = {
-"mercedes-classe-e":{fr:"Arrivez. Tout le monde a déjà compris.",ar:"هادي هي اللي تجي مع سيادتكم",pour:["prestige","route"],
+"mercedes-classe-e":{fr:"Arrivez. Tout le monde a déjà compris.",ar:"هادي اللي تجي مع سيادتكم، أناقة وجمال لأصحاب الذوق الرفيع",pour:["prestige","route"],
  d:"Grande berline de direction, longue de 4,94 m, la Classe E est faite pour avaler l'autoroute dans le silence. Celle-ci ajoute une présence rare : calandre à lames verticales, regard à LED et bouclier sport, sur un gris graphite qui va à toutes les occasions.",
  plus:["Confort de grande routière","Coffre de 540 litres","Face avant au style sport"],opt:["Double écran MBUX","Caméra de recul","Sièges chauffants","Aide au stationnement","Éclairage d'ambiance","Régulateur adaptatif"]},
 "vw-tiguan":{fr:"La famille devant, les soucis derrière.",ar:"ها أنت مولاي، ركّب وتبرّع أنت والوليدات",pour:["famille","route"],
