@@ -12,7 +12,7 @@ window.TEXTES = {
 "ford-kuga":{fr:"Un SUV qui a du muscle et de belles manières.",ar:"إلا كنتي كتقلّب على شي طونوبيلة ليك ولا للمدام، ها أنا لقيت لك الحديدة اللي توالمك",pour:["famille","route"],
  d:"Ligne basse, épaules larges, grande calandre chromée : ce Kuga a l'allure d'un sportif et l'espace d'un familial. Sa banquette arrière coulissante laisse choisir entre plus de jambes et plus de bagages.",
  plus:["Banquette arrière coulissante","Phares à LED","Jantes bicolores"],opt:["Écran SYNC 3","Affichage tête haute","Hayon mains libres","Caméra de recul","Sièges chauffants","Audio B&O"]},
-"skoda-octavia":{fr:"Tout d'une grande. Sauf l'addition d'une grande.",pour:["famille","route"],
+"skoda-octavia":{fr:"Tout d'une grande. Sauf l'addition d'une grande.",ar:"النخوة والأناقة، وبثمن معقول",pour:["famille","route"],
  d:"Modèle 2023, la plus récente de notre vitrine. L'Octavia est la voiture de ceux qui comptent bien : 600 litres de coffre, de la place aux jambes à l'arrière, une planche de bord moderne et une ligne qui ne vieillira pas vite.",
  plus:["Année 2023","600 litres de coffre","Beaucoup de place à l'arrière"],opt:["Compteurs numériques","Grand écran central","Hayon électrique","Caméra de recul","Régulateur adaptatif","Climatisation automatique"]},
 "renault-captur":{fr:"Petit format, grande allure.",ar:"هادي اللي تصلح ليك، مدام",pour:["ville","famille"],
