@@ -30,7 +30,7 @@ window.TEXTES = {
 "ford-kuga-vignale":{fr:"Le Kuga en tenue de soirée.",ar:"باقي ما تزوجتي؟ العروسة عندنا، وبالكسوة البيضا حتى هي",pour:["prestige","famille"],
  d:"Vignale est la finition la plus raffinée de Ford. On la reconnaît à sa calandre en nid d'abeille cerclée de chrome et à ce blanc nacré qui change avec la lumière. Un SUV familial, avec un vrai supplément d'élégance.",
  plus:["Finition haut de gamme Vignale","Blanc nacré","Habitacle familial"],opt:["Sellerie cuir Vignale","Hayon mains libres","Écran SYNC 3","Sièges et volant chauffants","Caméra de recul","Audio Sony"]},
-"renault-megane":{fr:"On se retourne quand elle arrive. Et quand elle part.",pour:["ville","route"],
+"renault-megane":{fr:"On se retourne quand elle arrive. Et quand elle part.",ar:"تهلا فراسك، وتكايس على جيبك",pour:["ville","route"],
  d:"Son grand trait de lumière rouge, d'un bord à l'autre du coffre, suffit à la reconnaître la nuit. Basse, large et noire, cette Mégane a une allure de sportive et la facilité d'une compacte de tous les jours.",
  plus:["Signature arrière à LED","Ligne basse et large","À l'aise en ville"],opt:["Affichage tête haute","Modes de conduite Multi-Sense","Caméra de recul","Grand écran tactile","Climatisation automatique","Éclairage d'ambiance"]},
 "kia-ceed":{fr:"Blanche, vive, et facile à vivre.",pour:["ville","famille"],
