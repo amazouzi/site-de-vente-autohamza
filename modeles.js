@@ -24,5 +24,7 @@ window.MODELES = {
  {"f":"photos/modele-kia-sportage-4.webp","t":"Compteurs","i":1,"a":"Milhouse35","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:Kia_Sportage_(QL)_Dashboard.jpg","lu":"https://creativecommons.org/licenses/by-sa/4.0"},
  {"f":"photos/modele-kia-sportage-5.webp","t":"Places arrière","i":1,"a":"Milhouse35","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:Kia_Sportage_(QL)_Rear_Seats.jpg","lu":"https://creativecommons.org/licenses/by-sa/4.0"}],
 "renault-megane":[
- {"f":"photos/modele-renault-megane-4.webp","t":"Volant et écran","i":1,"a":"Herranderssvensson","l":"CC BY-SA 3.0","u":"https://commons.wikimedia.org/wiki/File:2016_Renault_Megane_IV_dash.jpg","lu":"https://creativecommons.org/licenses/by-sa/3.0"}]
+ {"f":"photos/modele-renault-megane-4.webp","t":"Volant et écran","i":1,"a":"Herranderssvensson","l":"CC BY-SA 3.0","u":"https://commons.wikimedia.org/wiki/File:2016_Renault_Megane_IV_dash.jpg","lu":"https://creativecommons.org/licenses/by-sa/3.0"}],
+"ford-kuga-vignale":[
+ {"f":"photos/modele-ford-kuga-vignale-2.webp","t":"Vue arrière","i":0,"a":"Steinfeld-feld","l":"CC BY-SA 4.0","u":"https://commons.wikimedia.org/wiki/File:2017_Ford_Kuga_Mk2_facelift_rear_EU_specification_(white)_1.jpg","lu":"https://creativecommons.org/licenses/by-sa/4.0"}]
 };
