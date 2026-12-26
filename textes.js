@@ -51,7 +51,7 @@ window.BESOINS = {
 famille:["De la place pour tous, et pour les valises","ركبو كاملين، وخليو الصداع فالدار"],
 ville:["La ville rétrécit, votre stress aussi","الزحام كاين، ولكن نتا كتسمع الشعبي"],
 route:["Le plus beau du voyage, c'est déjà la route","عمر أتاي فالطيرموس ويالاه"],
-prestige:["Certaines voitures se garent. Celles-ci font leur entrée.","هادو هما الطوموبيلات اللي يصلاحو لمولاي"]
+prestige:["Certaines voitures se garent. Celles-ci font leur entrée.","إيوا هادي هي الطوموبيلة اللي تجي معاك، مولاي"]
 };
 /* « Vous vous reconnaissez ? » : [phrase, darija, voiture] */
 window.SITUATIONS = [
