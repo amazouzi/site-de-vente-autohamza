@@ -83,3 +83,5 @@ table{border-collapse:collapse;width:100%;min-width:520px;margin:16px 0}td,th{pa
 #grid .want .ar,#fiche .fin .ar{color:#111}
 .sit a{background:var(--up)}.sit img{height:auto;min-height:0;aspect-ratio:3/2}.sit a>div{position:static;display:block;background:none;padding:16px 18px 20px}
 .story>div{grid-column:1/-1;max-width:78ch}
+
+.card .ar,.buy .ar:not(.more){font-size:22px;line-height:1.45}#hname .ar{font-size:27px;line-height:1.45;margin-top:12px;color:#fff}#fiche .fin .ar{font-size:32px;margin:0}@media(max-width:560px){#hname .ar{font-size:24px}}
