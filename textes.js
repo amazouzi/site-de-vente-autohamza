@@ -27,7 +27,7 @@ window.TEXTES = {
 "kia-sportage":{fr:"Noir. Net. Prêt à partir.",ar:"بلا ما تخاف تقيس لك المدام الطوموبيل. عندك الطوموبيل أوتوماتيك، كتسوق غير بوحدها",pour:["famille","route"],
  d:"Entièrement noir, ce Sportage 2019 a du caractère sans en faire trop. Dedans, le modèle est réputé pour son espace et sa planche de bord claire ; dehors, sa calandre « nez de tigre » se reconnaît de loin.",
  plus:["Tout de noir vêtu","491 litres de coffre","Cinq vraies places"],opt:["Toit panoramique","Caméra de recul","Sièges chauffants","Navigation","Climatisation deux zones","Clé mains libres"]},
-"ford-kuga-vignale":{fr:"Le Kuga en tenue de soirée.",ar:"أنت يا سيدي مازال ما مزوجش، أنا جبت لك العروسة، بيضا",pour:["prestige","famille"],
+"ford-kuga-vignale":{fr:"Le Kuga en tenue de soirée.",ar:"إيوا السي العريس، أنا جبت لك لالة العروسة، وبالكسوة البيضا",pour:["prestige","famille"],
  d:"Vignale est la finition la plus raffinée de Ford. On la reconnaît à sa calandre en nid d'abeille cerclée de chrome et à ce blanc nacré qui change avec la lumière. Un SUV familial, avec un vrai supplément d'élégance.",
  plus:["Finition haut de gamme Vignale","Blanc nacré","Habitacle familial"],opt:["Sellerie cuir Vignale","Hayon mains libres","Écran SYNC 3","Sièges et volant chauffants","Caméra de recul","Audio Sony"]},
 "renault-megane":{fr:"On se retourne quand elle arrive. Et quand elle part.",pour:["ville","route"],
