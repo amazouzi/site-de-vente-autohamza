@@ -15,7 +15,7 @@ window.TEXTES = {
 "skoda-octavia":{fr:"Tout d'une grande. Sauf l'addition d'une grande.",ar:"هادي ديال الناس اللي كيفهمو",pour:["famille","route"],
  d:"Modèle 2023, la plus récente de notre vitrine. L'Octavia est la voiture de ceux qui comptent bien : 600 litres de coffre, de la place aux jambes à l'arrière, une planche de bord moderne et une ligne qui ne vieillira pas vite.",
  plus:["Année 2023","600 litres de coffre","Beaucoup de place à l'arrière"],opt:["Compteurs numériques","Grand écran central","Hayon électrique","Caméra de recul","Régulateur adaptatif","Climatisation automatique"]},
-"renault-captur":{fr:"Petit format, grande allure.",ar:"هادي اللي تصلاح ليك ألمدام",pour:["ville","famille"],
+"renault-captur":{fr:"Petit format, grande allure.",ar:"هادي اللي تصلاح ليك، مدام",pour:["ville","famille"],
  d:"Bleu profond, toit noir, regard à LED en forme de C : le Captur met de la couleur dans la ville. Haut perché mais court (4,23 m), il se gare facilement et accueille quand même toute la famille.",
  plus:["Peinture bicolore bleu et noir","4,23 m : facile à garer","Banquette arrière coulissante"],opt:["Écran EASY LINK","Caméra de recul","Climatisation automatique","Clé mains libres","Chargeur sans fil","Apple CarPlay et Android Auto"]},
 "mercedes-classe-c":{fr:"L'étoile, sans attendre.",ar:"هادي هي اللي تجي مع سيادتكم",pour:["prestige","route"],
