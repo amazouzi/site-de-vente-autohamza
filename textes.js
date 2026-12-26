@@ -24,7 +24,7 @@ window.TEXTES = {
 "nissan-qashqai":{fr:"Le SUV que tout le monde connaît. Pour de bonnes raisons.",ar:"جبت لك طونوبيلة عائلية تهزك نتا والوليدات والفاليزات",pour:["famille","ville"],
  d:"Le Qashqai a lancé la mode des SUV familiaux et reste une référence. Assez haut pour voir loin, assez compact pour la médina et ses alentours, avec une calandre en V et des feux à LED qui lui gardent un air moderne.",
  plus:["Valeur sûre du marché","Compact et haut perché","Signature lumineuse à LED"],opt:["Caméra panoramique 360°","Toit vitré","Clé mains libres","Aide au maintien de voie","Sièges chauffants","Navigation NissanConnect"]},
-"kia-sportage":{fr:"Noir. Net. Prêt à partir.",ar:"إلا كنتي يلاه شاد البيرمي، بلا ما تخاف، هاد الطونوبيلة هي اللي تصلح ليك",pour:["famille","route"],
+"kia-sportage":{fr:"Noir. Net. Prêt à partir.",ar:"بلا ما تخاف تقيس لك المدام الطوموبيل. عندك الطوموبيل أوتوماتيك، كتسوق غير بوحدها",pour:["famille","route"],
  d:"Entièrement noir, ce Sportage 2019 a du caractère sans en faire trop. Dedans, le modèle est réputé pour son espace et sa planche de bord claire ; dehors, sa calandre « nez de tigre » se reconnaît de loin.",
  plus:["Tout de noir vêtu","491 litres de coffre","Cinq vraies places"],opt:["Toit panoramique","Caméra de recul","Sièges chauffants","Navigation","Climatisation deux zones","Clé mains libres"]},
 "ford-kuga-vignale":{fr:"Le Kuga en tenue de soirée.",pour:["prestige","famille"],
