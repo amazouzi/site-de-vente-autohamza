@@ -3,7 +3,7 @@
    déplacez-la dans « vu » (vehicules.js) : elle sera alors affichée comme présente. pour : famille, ville, route, prestige.
    ar : accroche en darija, courte, parlée, avec le sourire (« هادي هي اللي... »). Ne jamais traduire le français. */
 window.TEXTES = {
-"mercedes-classe-e":{fr:"Arrivez. Tout le monde a déjà compris.",ar:"هادي هي اللي تجي مع سيادتكم",pour:["prestige","route"],
+"mercedes-classe-e":{fr:"Arrivez. Tout le monde a déjà compris.",ar:"هادي إلا شافوك دايز بيها، يسحاب ليهم شي وزير",pour:["prestige","route"],
  d:"Grande berline de direction, longue de 4,94 m, la Classe E est faite pour avaler l'autoroute dans le silence. Celle-ci ajoute une présence rare : calandre à lames verticales, regard à LED et bouclier sport, sur un gris graphite qui va à toutes les occasions.",
  plus:["Confort de grande routière","Coffre de 540 litres","Face avant au style sport"],opt:["Double écran MBUX","Caméra de recul","Sièges chauffants","Aide au stationnement","Éclairage d'ambiance","Régulateur adaptatif"]},
 "vw-tiguan":{fr:"La famille devant, les soucis derrière.",ar:"هادي كتهز حتى النسيبة",pour:["famille","route"],
@@ -18,7 +18,7 @@ window.TEXTES = {
 "renault-captur":{fr:"Petit format, grande allure.",ar:"هادي اللي تصلاح ليك ألمدام",pour:["ville","famille"],
  d:"Bleu profond, toit noir, regard à LED en forme de C : le Captur met de la couleur dans la ville. Haut perché mais court (4,23 m), il se gare facilement et accueille quand même toute la famille.",
  plus:["Peinture bicolore bleu et noir","4,23 m : facile à garer","Banquette arrière coulissante"],opt:["Écran EASY LINK","Caméra de recul","Climatisation automatique","Clé mains libres","Chargeur sans fil","Apple CarPlay et Android Auto"]},
-"mercedes-classe-c":{fr:"L'étoile, sans attendre.",ar:"هادي إلا شافوك دايز بيها، يسحاب ليهم شي وزير",pour:["prestige","route"],
+"mercedes-classe-c":{fr:"L'étoile, sans attendre.",ar:"هادي هي اللي تجي مع سيادتكم",pour:["prestige","route"],
  d:"Une vraie Mercedes à propulsion, compacte et solide de ligne. Sa robe noire, ses trois lames argentées et sa grande étoile dans la calandre lui donnent une élégance classique qui traverse les modes.",
  plus:["Élégance intemporelle","Coffre de 475 litres","Accès à l'univers Mercedes"],opt:["Système COMAND","Sièges à réglage électrique","Aide au stationnement","Régulateur de vitesse","Climatisation automatique","Phares directionnels"]},
 "nissan-qashqai":{fr:"Le SUV que tout le monde connaît. Pour de bonnes raisons.",ar:"هادي كيعرفها حتى نسيبك",pour:["famille","ville"],
@@ -49,7 +49,7 @@ window.SLOGANS = [
 window.BESOINS = {
 "":["Laquelle vous ressemble ?","اختار على خاطرك، وإلا حصلتي عيط للمدام"],
 famille:["De la place pour tous, et pour les valises","ركبو كاملين، وخليو الصداع فالدار"],
-ville:["La ville rétrécit, votre stress aussi","الزحام كاين، ولكن نتا كتسمع الشعبي"],
+ville:["La ville rétrécit, votre stress aussi","هادو هما الطوموبيلات اللي يصلاحو لمولات الدار"],
 route:["Le plus beau du voyage, c'est déjà la route","عمر أتاي فالطيرموس ويالاه"],
 prestige:["Certaines voitures se garent. Celles-ci font leur entrée.","هادو ديال سيادتكم، وقف نيشان"]
 };
