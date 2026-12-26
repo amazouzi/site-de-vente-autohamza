@@ -9,7 +9,7 @@ window.TEXTES = {
 "vw-tiguan":{fr:"La famille devant, les soucis derrière.",ar:"ها أنت مولاي، ركّب وتبرّع أنت والوليدات",pour:["famille","route"],
  d:"Le Tiguan fait tout bien : position haute, grand coffre, habitacle lumineux sous son toit ouvrant. En bleu nuit, avec ses barres chromées et sa signature à LED, il reste élégant du lundi à l'école au dimanche à Ifrane.",
  plus:["Toit ouvrant panoramique","Jusqu'à 615 litres de coffre","Position de conduite haute"],opt:["Compteurs numériques","Régulateur adaptatif","Hayon électrique","Caméra de recul","Climatisation trois zones","Apple CarPlay et Android Auto"]},
-"ford-kuga":{fr:"Un SUV qui a du muscle et de belles manières.",pour:["famille","route"],
+"ford-kuga":{fr:"Un SUV qui a du muscle et de belles manières.",ar:"إلا كنتي كتقلّب على شي طونوبيلة ليك ولا للمدام، ها أنا لقيت لك الحديدة اللي توالمك",pour:["famille","route"],
  d:"Ligne basse, épaules larges, grande calandre chromée : ce Kuga a l'allure d'un sportif et l'espace d'un familial. Sa banquette arrière coulissante laisse choisir entre plus de jambes et plus de bagages.",
  plus:["Banquette arrière coulissante","Phares à LED","Jantes bicolores"],opt:["Écran SYNC 3","Affichage tête haute","Hayon mains libres","Caméra de recul","Sièges chauffants","Audio B&O"]},
 "skoda-octavia":{fr:"Tout d'une grande. Sauf l'addition d'une grande.",pour:["famille","route"],
