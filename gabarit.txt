@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Auto Hamza Meknès</title>
+<meta name="claude:search" content="Site vitrine d'Auto Hamza, vendeur de voitures d'occasion automatiques à Marjane, Meknès. On parcourt les voitures, on filtre, on compare, on ouvre une fiche avec photos extérieures et intérieures, descriptions, options et accroches en darija, puis on appelle ou on écrit sur WhatsApp. Style showroom de nuit, noir et jaune. Aussi : catalogue auto, concession, car dealer website.">
+<meta name="description" content="Auto Hamza, voitures automatiques d'occasion à Marjane, Meknès. Mercedes, Volkswagen, Ford, Škoda, Renault, Nissan, Kia. Appelez le 06 62 03 47 23."><meta property="og:title" content="Auto Hamza Meknès"><meta property="og:description" content="Votre prochaine automatique est à Meknès. مرحبا بيك"><meta property="og:image" content="photos/mercedes-classe-e.webp">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,600;1,700;1,800&family=Barlow:wght@400;500;600&family=Cairo:wght@700&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 300 104"><path d="M30 44C70 22 104 24 132 26 178 30 226 22 276 42 230 32 190 38 150 36 108 32 72 32 30 44Z" fill="#fff"/><path d="M98 24C124 4 170 0 210 26 172 12 136 10 98 24Z" fill="#ffd21a"/><text x="14" y="83" font-family="Kanit,Arial Black,sans-serif" font-style="italic" font-weight="800" font-size="43" fill="#fff" textLength="112" lengthAdjust="spacingAndGlyphs">AUTO</text><text x="136" y="83" font-family="Kanit,Arial Black,sans-serif" font-style="italic" font-weight="800" font-size="43" fill="#ffd21a" textLength="152" lengthAdjust="spacingAndGlyphs">HAMZA</text><path d="M14 91H92L88 97H10ZM196 91H282L278 97H192Z" fill="#ffd21a"/></symbol>
+<symbol id="tel" viewBox="0 0 24 24"><path fill="currentColor" d="M7 2 3 4c-1 8 8 18 17 17l2-4-5-3-2 2c-3-1-5-4-6-7l2-2Z"/></symbol></svg>
+<a class="skip" href="#stock">Aller aux voitures</a>
+<header><a href="#accueil" class="logo" aria-label="Auto Hamza, accueil"><svg><use href="#logo"/></svg></a>
+<nav><a href="#stock">Voitures</a><a href="#achat">Acheter</a><a href="#contact">Contact</a></nav>
+<a class="btn call" data-tel><svg><use href="#tel"/></svg><span></span></a></header>
+
+<div class="adm bandeau"><b>Votre espace</b><button class="btn" data-gerer>Gérer mon site</button></div>
+<main id="home">
+<section id="accueil" class="hero"><div class="say"><h1>Votre prochaine automatique vous attend à Meknès</h1><p class="ar" lang="ary" dir="rtl">مرحبا بيك</p><div id="hname"></div><div class="row"><a class="btn" id="hsee">Découvrir cette voiture</a><a class="btn line" data-wa>Demander un prix</a></div></div>
+<a class="frame" id="hpic"><img alt="" width="1170" height="780" fetchpriority="high"></a>
+<div class="strip" id="hstrip" aria-label="Choisir une voiture"></div></section>
+
+<section class="promise"><p><b lang="ary" dir="rtl">ثقة وأمان</b></p><p><b lang="ary" dir="rtl">خدمة متميزة</b></p><p><b lang="ary" dir="rtl">معاملة طيبة</b></p></section>
+
+<div class="slo" id="slo"></div>
+
+<section id="stock" class="band"><a class="tarif" data-wa><b>Prix sur appel. Pour en savoir plus, veuillez nous contacter.</b><b lang="ary" dir="rtl">باغي تشري تواصل معانا</b></a><div class="head"><div id="titre"></div><p id="count" role="status"></p></div>
+<div class="needs" id="needs" role="group" aria-label="Votre besoin"></div>
+<div class="filters"><div class="chips" id="types" role="group" aria-label="Carrosserie"></div>
+<label>Recherche<input id="q" type="search" placeholder="Tiguan, bleu, toit…"></label>
+<label>Marque<select id="marque"></select></label>
+<label>Trier par<select id="tri"><option value="">Sélection Auto Hamza</option><option value="an">Plus récentes</option><option value="nom">Marque, de A à Z</option><option value="long">Plus compactes</option></select></label></div>
+<div class="grid" id="grid"></div></section>
+<section id="auto" class="band white"><div class="split"><div><h2>Une fois que l'on passe à l'automatique, on ne revient pas</h2></div><img src="photos/modele-vw-tiguan-3.webp" alt="Habitacle d'un Volkswagen Tiguan à boîte automatique" loading="lazy" width="1280" height="850"></div>
+<div class="why"><div><h3>Les bouchons deviennent supportables</h3><p>Plus d'embrayage à chaque mètre. Votre jambe gauche se repose, votre humeur aussi.</p></div><div><h3>Les montées ne font plus peur</h3><p>Démarrer en côte, même chargé, demande seulement d'accélérer doucement.</p></div><div><h3>Toute la famille peut conduire</h3><p>P, R, N, D : quatre lettres à connaître, et chacun prend le volant en confiance.</p></div></div></section>
+</main>
+
+<main id="fiche" hidden></main>
+
+<section id="achat" class="band yellow"><h2>Simple comme une poignée de main</h2><p class="ar" lang="ary" dir="rtl">الله يجعل البركة</p><ol>
+<li><h3>Appelez</h3><p>Demandez le prix, le kilométrage et la disponibilité de la voiture choisie.</p></li>
+<li><h3>Venez la voir</h3><p>À Marjane, Meknès : regardez la carrosserie, l'habitacle, et essayez la boîte automatique.</p></li>
+<li><h3>Vérifiez les papiers</h3><p>Carte grise, visite technique, vignette et assurance. Pour un véhicule importé, demandez aussi le dédouanement.</p></li>
+<li><h3>Signez et payez</h3><p>Paiement au comptant, sans crédit. Le contrat de vente est légalisé, puis la carte grise passe à votre nom.</p></li></ol></section>
+
+<section id="faq" class="band"><h2>Vos questions, nos réponses franches</h2><div class="faq">
+<details open><summary>Comment connaître le prix ?</summary><p>Nos prix sont communiqués par téléphone ou sur WhatsApp, en dirhams. Pour en savoir plus, veuillez nous contacter.</p><p lang="ary" dir="rtl">باغي تشري تواصل معانا</p></details>
+<details><summary>Proposez-vous un crédit ?</summary><p>Non. La vente se fait au comptant : un prix, un paiement, et la voiture est à vous.</p></details>
+<details><summary>Puis-je venir avec mon mécanicien ?</summary><p>C'est même un bon réflexe avant d'acheter une occasion. Prévenez-nous par téléphone pour préparer la voiture.</p></details>
+<details><summary>Les photos montrent-elles la vraie voiture ?</summary><p>Oui pour celles marquées « Notre voiture ». Les autres montrent le même modèle et le disent clairement.</p></details>
+<details><summary>J'habite loin de Meknès, comment faire ?</summary><p>Demandez d'abord des photos et une vidéo sur WhatsApp. Vous ne faites la route que si la voiture vous plaît.</p></details></div></section>
+
+<section id="contact" class="band"><div class="two"><div><h2>Un appel, et elle vous attend à Marjane, Meknès</h2><p class="ar" lang="ary" dir="rtl">مرحبا بكم وقت ما بغيتو</p><a class="big" data-tel><span></span></a><p>Dites-nous laquelle vous plaît et quand vous venez : nous préparons la voiture pour votre visite.</p><div class="row"><a class="btn" data-wa>Écrire sur WhatsApp</a><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Marjane+Mekn%C3%A8s" target="_blank" rel="noopener">Itinéraire vers Marjane</a></div></div>
+<form id="visite"><h3>Préparer ma visite</h3><label>Votre nom<input id="v-nom" autocomplete="name"></label><label>Voiture<select id="v-auto"></select></label><label>Jour souhaité<input id="v-jour" type="date"></label><label>Message<textarea id="v-msg" rows="3" placeholder="Une question sur la voiture ?"></textarea></label><a class="btn" id="v-go" target="_blank" rel="noopener">Ouvrir le message dans WhatsApp</a><button type="button" class="btn line" id="v-copy">Copier le message</button><p id="v-ok" role="status"></p></form></div></section>
+
+<footer><svg><use href="#logo"/></svg><p><span lang="ary" dir="rtl">الجودة .. ثقتكم</span><br>Voitures d'occasion automatiques<br>Marjane, Meknès</p><a data-tel><span></span></a><p class="fine">Les marques citées appartiennent à leurs propriétaires. Dimensions et volumes de coffre : données constructeur indicatives.</p></footer>
+
+<div id="cta"><a class="btn line" data-tel><svg><use href="#tel"/></svg><span></span></a><a class="btn" data-wa>WhatsApp</a></div>
+<div id="cmpbar" hidden><span></span><button class="btn" id="cmpgo">Comparer</button><button class="btn line" id="cmpx">Vider</button></div>
+<dialog id="dlg" aria-label="Comparaison"></dialog>
+<dialog id="gest" aria-label="Gérer mon site"></dialog>
+<script src="vehicules.js"></script><script src="textes.js"></script><script>window.GESTION=/*DONNEES*/null/*FIN*/</script><script src="modeles.js"></script><script src="app.js"></script><script src="gestion.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>

@@ -1,5 +1,5 @@
 /* « Gérer mon site » : visible seulement par le propriétaire, dans le site ouvert sur claude.ai.
-   Enregistrer écrit donnees.js et les nouvelles photos dans une nouvelle version du site. */
+   Enregistrer crée une nouvelle version du site. */
 (async()=>{
 const use=async n=>{try{return await window.claude?.use(n)}catch{return null}};
 const [user,art]=await Promise.all([use("user"),use("artifact")]);
@@ -13,21 +13,31 @@ const complet=c=>({...clone(c),photo:c.photo||`photos/${c.id}.webp`,photos:c.pho
 let base={tel:TEL,slogans:[...SLOGANS],voitures:STOCK.map(complet)},blobs={},occupe=false;
 const dire=(t,mal)=>{const e=$("#g-etat");if(e){e.textContent=t;e.classList.toggle("mal",!!mal)}};
 
-const utilises=b=>new Set(b.voitures.flatMap(c=>[c.photo,...c.photos]));
-async function enregistrer(neuf){
+/* Les photos vont dans le stockage du site, les textes dans index.html (d'après gabarit.txt).
+   Cette façon de faire marche aussi quand le site est ouvert au public. */
+const stock=use("assets"),envoyees={};
+async function enregistrer(neuf,fait="Enregistré. Le site est à jour."){
   if(occupe)return false;occupe=true;$$("button").forEach(b=>b.disabled=true);dire("Enregistrement en cours…");
-  const u=utilises(neuf),files={"donnees.js":"window.GESTION="+JSON.stringify(neuf).replace(/</g,"\\u003c")+";\n"};
-  for(const p in blobs)if(u.has(p))files[p]=blobs[p];
-  for(const p of utilises(base))if(p.startsWith("photos/client-")&&!u.has(p))files[p]=null;
   try{
-    await art.publish(files);
+    for(const c of neuf.voitures){const L=[c.photo,...c.photos];for(const [i,p] of L.entries())if(blobs[p]){
+      if(!envoyees[p]){const a=await stock;if(!a)throw{code:"photos"};envoyees[p]="/_blob/"+(await a.upload(blobs[p])).id}
+      L[i]=envoyees[p]}
+      c.photo=L[0];c.photos=L.slice(1)}
+    const r=await fetch("gabarit.txt",{cache:"no-store"});if(!r.ok)throw{code:"gabarit"};
+    const g=await r.text(),h=g.replace(/\/\*DONNEES\*\/[\s\S]*?\/\*FIN\*\//,()=>"/*DONNEES*/"+JSON.stringify(neuf).replace(/</g,"\\u003c")+"/*FIN*/");
+    if(h==g||!/^<!doctype html>/i.test(h))throw{code:"gabarit"};
+    try{sessionStorage.setItem("gestion",JSON.stringify([Date.now(),fait]))}catch{}
+    await art.publish(h);
     base=neuf;blobs={};STOCK.splice(0,STOCK.length,...clone(neuf.voitures));window.TEXTES=Object.fromEntries(STOCK.map(c=>[c.id,c.textes]));window.SLOGANS=neuf.slogans;
     SITE.remplir();return true;
   }catch(e){
+    try{sessionStorage.removeItem("gestion")}catch{}
     dire({conflict:"Le site a été modifié ailleurs entre-temps. Rechargez la page, puis refaites ce changement.",
-      capability_disabled:"Enregistrement impossible tant que le site est ouvert au public. Remettez-le en privé avec le bouton de partage, enregistrez, puis partagez-le de nouveau.",
-      too_large:"Les photos sont trop lourdes. Enregistrez-en moins à la fois.",
+      photos:"Les photos ne peuvent pas être envoyées d'ici. Ouvrez le site sur claude.ai avec votre compte.",
+      quota_or_state:"Il n'y a plus de place pour de nouvelles photos.",
+      too_large:"Une photo est trop lourde. Essayez-en une autre.",
       rate_limited:"Trop d'enregistrements d'un coup. Attendez une minute, puis réessayez.",
+      capability_disabled:"L'enregistrement n'est pas possible d'ici. Ouvrez le site sur claude.ai avec votre compte.",
       not_writer:"Ce compte n'a pas le droit de modifier le site.",not_granted:"Ce compte n'a pas le droit de modifier le site."}[e?.code]||"L'enregistrement n'a pas marché. Vos changements sont encore ici : réessayez.",true);
     return false;
   }finally{occupe=false;$$("button").forEach(b=>b.disabled=false)}
@@ -42,7 +52,7 @@ function liste(msg){
 }
 
 /* une voiture */
-let cur=null,idx=-1;
+let cur=null,idx=-1,change=false;
 const champ=(n,l,v,x="")=>`<label>${l}<input name="${n}" value="${esc(v)}" ${x}></label>`,zone=(n,l,v,r=4,x="")=>`<label class="large">${l}<textarea name="${n}" rows="${r}" ${x}>${esc(v)}</textarea></label>`;
 const choix=(n,l,v,o)=>`<label>${l}<select name="${n}">${[...new Set([...o,v||""])].map(x=>`<option value="${esc(x)}" ${x==(v||"")?"selected":""}>${esc(x||"À demander")}</option>`).join("")}</select></label>`;
 const POUR=[["famille","Famille"],["ville","Ville"],["route","Route"],["prestige","Prestige"]];
@@ -61,7 +71,7 @@ function fiche(i){
   <h3>Rubriques</h3><div class="g-cases">${POUR.map(([k,l])=>`<label class="case"><input type="checkbox" name="pour" value="${k}" ${t.pour.includes(k)?"checked":""}>${l}</label>`).join("")}</div>
   <h3>Dimensions en mm</h3><div class="g-deux">${["Longueur","Largeur","Hauteur","Empattement"].map((l,j)=>champ("dim"+j,l,c.dim[j],'inputmode="numeric"')).join("")}${champ("coffre","Coffre en litres",c.coffre,'inputmode="numeric"')}</div>
   <div class="g-bas"><p id="g-etat" role="status"></p><button class="btn">Enregistrer</button>${i<0?"":'<button type="button" class="btn line" data-a="supprimer">Supprimer la voiture</button>'}</div></form></div>`;
-  photos();D.scrollTop=0;
+  photos();D.scrollTop=0;change=false;
 }
 const nb=v=>{const n=parseInt(String(v).replace(/\D/g,""),10);return n||null},lignes=v=>v.split("\n").map(x=>x.trim()).filter(Boolean);
 const reduire=f=>new Promise((res,rej)=>{const r=new FileReader();r.onerror=rej;r.onload=()=>{const m=new Image();m.onerror=rej;m.onload=()=>{const k=Math.min(1,1600/Math.max(m.naturalWidth,m.naturalHeight)),c=document.createElement("canvas");c.width=Math.round(m.naturalWidth*k);c.height=Math.round(m.naturalHeight*k);const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);x.drawImage(m,0,0,c.width,c.height);c.toBlob(b=>b?res([b,c.toDataURL("image/jpeg",.84)]):rej(),"image/jpeg",.84)};m.src=r.result};r.readAsDataURL(f)});
@@ -69,8 +79,9 @@ const reduire=f=>new Promise((res,rej)=>{const r=new FileReader();r.onerror=rej;
 D.addEventListener("change",async e=>{if(e.target.type!="file")return;const c=cur,F=[...e.target.files];e.target.value="";let mal=0;dire("Préparation des photos…");
   for(const f of F)try{const [b,u]=await reduire(f),p=`photos/client-${Date.now().toString(36)}${Math.random().toString(36).slice(2,6)}.jpg`;blobs[p]=b;NEUF[p]=u;if(c.photo)c.photos.push(p);else c.photo=p}catch{mal++}
   if(cur==c&&$("#g-photos")){photos();dire(mal?`${mal} photo(s) illisible(s). Essayez en JPG ou PNG.`:"Photos ajoutées. Appuyez sur Enregistrer.",mal)}});
+D.addEventListener("input",()=>change=true);
 D.addEventListener("submit",async e=>{e.preventDefault();const f=e.target,v=n=>f.elements[n].value.trim(),n=clone(base);
-  if(f.dataset.f=="site"){const t=v("tel").replace(/\D/g,"").replace(/^212/,"0");if(!/^0\d{9}$/.test(t))return dire("Le téléphone doit avoir 10 chiffres et commencer par 0.",true),D.scrollTop=0;const autre=t!=base.tel;n.tel=t;n.slogans=lignes(v("slogans"));if(await enregistrer(n))liste(autre?"Enregistré. Le nouveau numéro s'affichera à la prochaine ouverture du site.":"Enregistré.");D.scrollTop=0;return}
+  if(f.dataset.f=="site"){const t=v("tel").replace(/\D/g,"").replace(/^212/,"0");if(!/^0\d{9}$/.test(t))return dire("Le téléphone doit avoir 10 chiffres et commencer par 0.",true),D.scrollTop=0;n.tel=t;n.slogans=lignes(v("slogans"));if(await enregistrer(n))liste("Enregistré. Le site est à jour.");D.scrollTop=0;return}
   if(!cur.photo)return dire("Ajoutez au moins une photo.",true);
   const c=cur;for(const k of["marque","modele","type","couleur","gen","carburant","moteur","main"])c[k]=v(k);for(const k of["annee","prix","km","cv","coffre"])c[k]=nb(v(k));
   c.dim=[0,1,2,3].map(j=>nb(v("dim"+j)));c.vendu=f.elements.vendu.checked;c.vu=lignes(v("vu"));if(f.elements.modele_ph)c.sansmodele=!f.elements.modele_ph.checked;
@@ -78,10 +89,12 @@ D.addEventListener("submit",async e=>{e.preventDefault();const f=e.target,v=n=>f
   if(idx<0){const s=(c.marque+"-"+c.modele).normalize("NFD").replace(/[^\w-]+/g,"-").toLowerCase();let id="v-"+s,k=2;while(n.voitures.some(x=>x.id==id))id="v-"+s+"-"+k++;c.id=id;n.voitures.unshift(c)}else n.voitures[idx]=c;
   if(await enregistrer(clone(n))){liste("Enregistré. Le site est à jour.");D.scrollTop=0}});
 D.addEventListener("click",async e=>{const b=e.target.closest("[data-a]");if(!b||occupe)return;const a=b.dataset.a,i=+b.dataset.i;
-  if(a=="fermer")D.close();else if(a=="retour"){blobs={};liste()}else if(a=="ajouter")fiche(-1);else if(a=="modifier")fiche(i);
-  else if(a=="monter"){const n=clone(base);n.voitures.splice(i-1,0,n.voitures.splice(i,1)[0]);if(await enregistrer(n))liste("Ordre enregistré.")}
-  else if(a=="premiere"||a=="retirer"){const P=[cur.photo,...cur.photos],[p]=P.splice(+b.dataset.p,1);if(a=="premiere")P.unshift(p);placer(P);photos()}
-  else if(a=="supprimer"){if(!b.dataset.sur){b.dataset.sur=1;b.textContent="Appuyez encore pour supprimer";return}const n=clone(base);n.voitures.splice(idx,1);if(await enregistrer(n)){location.hash="";liste("Voiture supprimée.");D.scrollTop=0}}});
+  if(a=="fermer")D.close();else if(a=="retour"){if(change&&!b.dataset.sur){b.dataset.sur=1;b.textContent="Quitter sans enregistrer";return}blobs={};liste()}else if(a=="ajouter")fiche(-1);else if(a=="modifier")fiche(i);
+  else if(a=="monter"){const n=clone(base);n.voitures.splice(i-1,0,n.voitures.splice(i,1)[0]);if(await enregistrer(n,"Ordre enregistré."))liste("Ordre enregistré.")}
+  else if(a=="premiere"||a=="retirer"){const P=[cur.photo,...cur.photos],[p]=P.splice(+b.dataset.p,1);if(a=="premiere")P.unshift(p);placer(P);photos();change=true}
+  else if(a=="supprimer"){if(!b.dataset.sur){b.dataset.sur=1;b.textContent="Appuyez encore pour supprimer";return}const n=clone(base);n.voitures.splice(idx,1);if(await enregistrer(n,"Voiture supprimée.")){location.hash="";liste("Voiture supprimée.");D.scrollTop=0}}});
 D.addEventListener("cancel",e=>{if(occupe||$("[data-f=voiture]"))e.preventDefault()});
 document.addEventListener("click",e=>{const g=e.target.closest("[data-gerer]"),m=e.target.closest("[data-edit]");if(!g&&!m)return;if(g)liste();else fiche(base.voitures.findIndex(c=>c.id==m.dataset.edit));if(!D.open)D.showModal()});
+/* après un enregistrement, le site se recharge : on revient à la liste */
+try{const [q,m]=JSON.parse(sessionStorage.getItem("gestion")||"[0]");sessionStorage.removeItem("gestion");if(Date.now()-q<60000){liste(m);D.showModal()}}catch{}
 })();

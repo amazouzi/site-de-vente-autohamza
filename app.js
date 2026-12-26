@@ -33,7 +33,7 @@ $("#types").onclick=e=>{const b=e.target.closest("button");if(!b)return;type=b.d
 ["#q","#marque","#tri"].forEach(i=>$(i).oninput=list);const remplir=()=>{slo();strip();menus();menus2();cmp.clear();list()};remplir();
 
 /* comparaison */
-const bar=()=>{$("#cmpbar").hidden=!cmp.size;$("#cmpbar span").textContent=cmp.size<2?"Choisissez une deuxième voiture":cmp.size+" voitures choisies";$("#cmpgo").disabled=cmp.size<2;$$("[data-c]").forEach(i=>{i.checked=cmp.has(i.dataset.c);i.disabled=cmp.size>2&&!i.checked})};
+const bar=()=>{$("#cmpbar").hidden=!cmp.size||!$("#fiche").hidden;$("#cmpbar span").textContent=cmp.size<2?"Choisissez une deuxième voiture":cmp.size+" voitures choisies";$("#cmpgo").disabled=cmp.size<2;$$("[data-c]").forEach(i=>{i.checked=cmp.has(i.dataset.c);i.disabled=cmp.size>2&&!i.checked})};
 $("#grid").addEventListener("change",e=>{const id=e.target.dataset.c;if(id){cmp[e.target.checked?"add":"delete"](id);bar()}});
 $("#cmpx").onclick=()=>{cmp.clear();bar()};
 $("#cmpgo").onclick=()=>{const C=S.filter(c=>cmp.has(c.id)),R=[["Prix",prix],["Année",c=>c.annee||"À demander"],["Carrosserie",c=>c.type],["Couleur",c=>c.couleur],["Longueur",c=>mm(c.dim[0])||"À demander"],["Hauteur",c=>mm(c.dim[2])||"À demander"],["Coffre",c=>c.coffre?c.coffre+" L":"À demander"],["Équipements visibles",c=>c.vu.join(", ")]];
@@ -55,10 +55,11 @@ const fiche=c=>{const X=TX(c);const own=[[main(c),"Notre voiture","Photo d'Auto 
  g.onscroll=mark;mark();T.forEach((b,j)=>b.onclick=()=>go(j));$$(".jump button").forEach(b=>b.onclick=()=>go(+b.dataset.j));const [p,n]=$$(".ctl button");p.onclick=()=>go(i-1);n.onclick=()=>go(i+1);g.onkeydown=e=>{const k={ArrowLeft:-1,ArrowRight:1}[e.key];if(k){e.preventDefault();go(i+k)}};const ad=`${X.ar?X.ar+"\n\n":""}${nom(c)}${c.annee?" "+c.annee:""}, ${c.couleur.toLowerCase()}, boîte automatique${c.km?", "+c.km.toLocaleString("fr-FR")+" km":""}\n${X.plus.map(p=>"• "+p).join("\n")}\n\n${c.prix?prix(c):"Prix sur appel\nPour en savoir plus, veuillez nous contacter\nباغي تشري تواصل معانا"}\nAuto Hamza, Marjane, Meknès\n${telF}`;const court=`${X.ar?X.ar+"\n":""}${nom(c)}, automatique. ${telF}`,cp=t=>navigator.clipboard.writeText(t).then(()=>$("#shok").textContent="Copié : collez-le sur WhatsApp ou Facebook.",()=>$("#shok").textContent=t);$("#share").onclick=()=>cp(ad);$("#share2").onclick=()=>cp(court);$("#v-auto").value=c.id;msg()};
 
 /* visite */
-const txt=()=>{const c=S.find(x=>x.id==$("#v-auto").value),j=$("#v-jour").value.split("-");return`Bonjour Auto Hamza${$("#v-nom").value?", je suis "+$("#v-nom").value.trim():""}. Je voudrais venir voir ${c?"la "+nom(c):"vos voitures automatiques"}${j[2]?` le ${j[2]}/${j[1]}/${j[0]}`:""}.${$("#v-msg").value?" "+$("#v-msg").value.trim():""}`},msg=()=>$("#v-go").href=wa(txt());
+const txt=()=>{const c=S.find(x=>x.id==$("#v-auto").value),j=$("#v-jour").validity.rangeUnderflow?[]:$("#v-jour").value.split("-");return`Bonjour Auto Hamza${$("#v-nom").value?", je suis "+$("#v-nom").value.trim():""}. Je voudrais venir voir ${c?"la "+nom(c):"vos voitures automatiques"}${j[2]?` le ${j[2]}/${j[1]}/${j[0]}`:""}.${$("#v-msg").value?" "+$("#v-msg").value.trim():""}`},msg=()=>$("#v-go").href=wa(txt());
+{const d=new Date();$("#v-jour").min=[d.getFullYear(),d.getMonth()+1,d.getDate()].map(n=>String(n).padStart(2,"0")).join("-")}
 $("#visite").addEventListener("input",msg);$("#visite").onsubmit=e=>e.preventDefault();msg();
 $("#v-copy").onclick=()=>navigator.clipboard.writeText(txt()).then(()=>$("#v-ok").textContent="Message copié.",()=>$("#v-ok").textContent=txt());
 
 /* une adresse par voiture */
-const route=()=>{const h=location.hash.slice(1),c=S.find(x=>x.id==h),shared=["achat","contact","faq"].includes(h);if(c){$("#home").hidden=true;$("#fiche").hidden=false;fiche(c);scrollTo({top:0,behavior:"instant"})}else if(!shared||$("#fiche").hidden){$("#fiche").hidden=true;$("#home").hidden=false;if(h)document.getElementById(h)?.scrollIntoView()}};
+const route=()=>{const h=location.hash.slice(1),c=S.find(x=>x.id==h),shared=["achat","contact","faq"].includes(h);if(c){$("#home").hidden=true;$("#fiche").hidden=false;fiche(c);scrollTo({top:0,behavior:"instant"});document.title=nom(c)+", Auto Hamza Meknès"}else if(!shared||$("#fiche").hidden){$("#fiche").hidden=true;$("#home").hidden=false;document.title="Auto Hamza Meknès";if(h)document.getElementById(h)?.scrollIntoView()}bar()};
 addEventListener("hashchange",route);route();window.SITE={src,remplir:()=>{remplir();route()}}; }
