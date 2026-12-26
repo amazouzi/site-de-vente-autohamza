@@ -38,13 +38,13 @@ window.TEXTES = {
  plus:["Toit vitré panoramique","Radars arrière","4,31 m : pratique partout"],opt:["Caméra de recul","Sièges et volant chauffants","Aide au maintien de voie","Écran tactile","Climatisation automatique","Clé mains libres"]}
 };
 
-/* Proverbes et formules du commerce au Maroc : [sens en français, darija]. */
+/* Bandeau en darija seule, sans traduction. Éviter tout proverbe qui parle de cher, de pas cher ou de mauvaise qualité. */
 window.SLOGANS = [
-["Achetez du bon, ou restez vous reposer","اشري المليح ولا اجلس تريح"],
-["Vos yeux sont votre balance","عينيك ميزانك"],
-["Ce qui est cher vaut son prix","الغالي ثمنو فيه"],
-["Trop bon marché, on en jette la moitié","عند رخصو تخلي نصو"],
-["Battez le fer tant qu'il est chaud","ضرب الحديد ما حدو سخون"]
+"مرحبا بيك، الدار دارك",
+"أجي شوف، الشوفة فابور",
+"خود وقتك، ما كاين زربة",
+"جرب قبل ما تشري",
+"عينيك ميزانك"
 ];
 /* Titre au-dessus des voitures, selon le besoin choisi. */
 window.BESOINS = {

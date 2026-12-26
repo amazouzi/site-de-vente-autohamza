@@ -6,7 +6,7 @@ $$("[data-tel]").forEach(a=>{a.href="tel:+212"+TEL.slice(1);a.querySelector("spa
 $$("[data-wa]").forEach(a=>{a.href=wa("Bonjour Auto Hamza, je cherche une voiture automatique.");a.target="_blank";a.rel="noopener"});
 
 const ph=([f,a],t="p")=>`<${t}>${esc(f)}</${t}>${a?`<p class="ar" lang="ary" dir="rtl">${esc(a)}</p>`:""}`;
-$("#slo").innerHTML=(window.SLOGANS||[]).map(s=>`<div>${ph(s)}</div>`).join("");
+$("#slo").innerHTML=(window.SLOGANS||[]).map(s=>`<p class="ar" lang="ary" dir="rtl">${esc(s)}</p>`).join("");
 $("#sit").innerHTML=(window.SITUATIONS||[]).map(([f,a,id])=>{const c=S.find(x=>x.id==id&&!x.vendu);return c?`<a href="#${id}"><img src="${main(c)}" alt="" loading="lazy" width="1170" height="780"><div>${ph([f,a],"h3")}<span>Voir la ${esc(nom(c))}</span></div></a>`:""}).join("");
 
 /* accueil */
@@ -16,8 +16,8 @@ $("#hstrip").innerHTML=S.map(c=>`<button aria-label="${esc(nom(c))}"><img src="$
 /* stock */
 let type="",cmp=new Set();const uniq=k=>[...new Set(S.map(c=>c[k]))].sort((a,b)=>a.localeCompare(b,"fr"));
 $("#types").innerHTML=["",...uniq("type")].map(t=>`<button data-t="${t}" aria-pressed="${!t}">${t||"Toutes"}</button>`).join("");
-const N=[["","Toutes","الكل"],["famille","Pour la famille","للعائلة"],["ville","Pour la ville","للمدينة"],["route","Pour la route","للسفر"],["prestige","Pour le prestige","للفخامة"]];let need="";
-$("#needs").innerHTML=N.map(([k,f,a])=>`<button data-n="${k}" aria-pressed="${!k}"><b>${f}</b><span lang="ary" dir="rtl">${a}</span></button>`).join("");
+const N=[["","Toutes"],["famille","Pour la famille"],["ville","Pour la ville"],["route","Pour la route"],["prestige","Pour le prestige"]];let need="";
+$("#needs").innerHTML=N.map(([k,f])=>`<button data-n="${k}" aria-pressed="${!k}"><b>${f}</b></button>`).join("");
 $("#marque").innerHTML='<option value="">Toutes</option>'+uniq("marque").map(m=>`<option>${esc(m)}</option>`).join("");
 $("#v-auto").innerHTML='<option value="">Je ne sais pas encore</option>'+S.map(c=>`<option value="${c.id}">${esc(nom(c))}</option>`).join("");
 const card=c=>`<article class="card"><a class="pic" href="#${c.id}" tabindex="-1"><img src="${main(c)}" alt="${esc(nom(c))}, ${esc(c.couleur.toLowerCase())}" loading="lazy" width="1170" height="780">${c.vendu?'<span class="sold">Vendue</span>':""}</a><div class="b"><h3><a href="#${c.id}">${esc(nom(c))}</a></h3><p class="hook">${esc(TX(c).fr)}</p><p class="ar" lang="ary" dir="rtl">${esc(TX(c).ar)}</p><p>${c.annee?c.annee+", ":""}${esc(c.type)}, automatique<br>${esc(c.couleur)}${c.km?`, ${c.km.toLocaleString("fr-FR")} km`:""}</p>${prixH(c)}<div class="foot"><label class="cmp"><input type="checkbox" id="cmp-${c.id}" data-c="${c.id}" ${cmp.has(c.id)?"checked":""}>Comparer</label><a class="see" href="#${c.id}">Voir la fiche</a></div></div></article>`;
