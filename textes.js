@@ -33,7 +33,7 @@ window.TEXTES = {
 "renault-megane":{fr:"On se retourne quand elle arrive. Et quand elle part.",ar:"تهلا فراسك، وتكايس على جيبك",pour:["ville","route"],
  d:"Son grand trait de lumière rouge, d'un bord à l'autre du coffre, suffit à la reconnaître la nuit. Basse, large et noire, cette Mégane a une allure de sportive et la facilité d'une compacte de tous les jours.",
  plus:["Signature arrière à LED","Ligne basse et large","À l'aise en ville"],opt:["Affichage tête haute","Modes de conduite Multi-Sense","Caméra de recul","Grand écran tactile","Climatisation automatique","Éclairage d'ambiance"]},
-"kia-ceed":{fr:"Blanche, vive, et facile à vivre.",pour:["ville","famille"],
+"kia-ceed":{fr:"Blanche, vive, et facile à vivre.",ar:"جودة وأمان، وحنا نعطيوك عليها الضمان",pour:["ville","famille"],
  d:"Carrosserie blanche, toit vitré noir, petit becquet : la Ceed a du style sans être capricieuse. Courte dehors, spacieuse dedans, c'est la compacte que l'on prend pour aller travailler et que l'on garde pour partir en week-end.",
  plus:["Toit vitré panoramique","Radars arrière","4,31 m : pratique partout"],opt:["Caméra de recul","Sièges et volant chauffants","Aide au maintien de voie","Écran tactile","Climatisation automatique","Clé mains libres"]}
 };
