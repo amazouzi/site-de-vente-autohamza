@@ -21,7 +21,7 @@ window.TEXTES = {
 "mercedes-classe-c":{fr:"L'étoile, sans attendre.",ar:"إلا كنتي باغي تركب على المرسيدس، أنا جبت لك الهوتة وبثمن مناسب",pour:["prestige","route"],
  d:"Une vraie Mercedes à propulsion, compacte et solide de ligne. Sa robe noire, ses trois lames argentées et sa grande étoile dans la calandre lui donnent une élégance classique qui traverse les modes.",
  plus:["Élégance intemporelle","Coffre de 475 litres","Accès à l'univers Mercedes"],opt:["Système COMAND","Sièges à réglage électrique","Aide au stationnement","Régulateur de vitesse","Climatisation automatique","Phares directionnels"]},
-"nissan-qashqai":{fr:"Le SUV que tout le monde connaît. Pour de bonnes raisons.",ar:"عندك الوليدات وكتبغي تسافر؟ جبت لك طونوبيلة عائلية تهزك نتا وياهم والفاليزات",pour:["famille","ville"],
+"nissan-qashqai":{fr:"Le SUV que tout le monde connaît. Pour de bonnes raisons.",ar:"جبت لك طونوبيلة عائلية تهزك نتا والوليدات والفاليزات",pour:["famille","ville"],
  d:"Le Qashqai a lancé la mode des SUV familiaux et reste une référence. Assez haut pour voir loin, assez compact pour la médina et ses alentours, avec une calandre en V et des feux à LED qui lui gardent un air moderne.",
  plus:["Valeur sûre du marché","Compact et haut perché","Signature lumineuse à LED"],opt:["Caméra panoramique 360°","Toit vitré","Clé mains libres","Aide au maintien de voie","Sièges chauffants","Navigation NissanConnect"]},
 "kia-sportage":{fr:"Noir. Net. Prêt à partir.",pour:["famille","route"],
